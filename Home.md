@@ -36,7 +36,7 @@
 - If it is only one version of the pipe comment two others in _Main.py_
 - run _Main.py_ script
 
-## Paraview
+## ParaView
 
 - Change data in *swirlNumberFilter.py*
 
